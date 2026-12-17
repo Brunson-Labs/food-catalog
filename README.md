@@ -1,7 +1,7 @@
 # Food catalog
 
 Prebuilt SQLite food databases for Macro Tracker. The app downloads the latest release from
-`https://github.com/RobbinDuhBank/food-catalog/releases/latest/download/catalog.json`.
+`https://github.com/Brunson-Labs/food-catalog/releases/latest/download/catalog.json`.
 
 Each release contains `catalog.json` (file sizes and SHA-256 checksums) and the databases it lists.
 
